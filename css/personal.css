@@ -1,0 +1,118 @@
+.page-header{
+    text-align:center;
+    margin:130px auto 55px;
+}
+.page-header h1{
+    font-family:"Playfair Display",serif;
+    font-size:54px;
+    color:#4b3429;
+    margin-bottom:10px;
+}
+.page-header p{
+    font-size:17px;
+    color:#7a7a7a;
+}
+.personal-page{
+    max-width:900px;
+    margin:0 auto 80px;
+    padding:0 20px;
+    box-sizing:border-box;
+}
+.personal-card{
+    background:#fff;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    box-sizing:border-box;
+    width:100%;
+}
+.form-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:24px;
+}
+.form-group label{
+    font-weight:600;
+    color:#4b3429;
+    margin-bottom:8px;
+}
+.form-group input{
+    padding:14px 18px;
+    border:1px solid #ddd;
+    border-radius:12px;
+    font-size:16px;
+    font-family:"Poppins",sans-serif;
+    outline:none;
+    transition:.3s;
+}
+.form-group input:focus{
+    border-color:#c98452;
+    box-shadow:0 0 0 3px rgba(201,132,82,.15);
+}
+.row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+.button-group{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    margin-top:35px;
+}
+.cancel-btn,
+.save-btn{
+    border:none;
+    border-radius:30px;
+    padding:14px 30px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+    font-family:"Poppins",sans-serif;
+}
+.cancel-btn{
+    background:#e5e5e5;
+    color:#555;
+}
+.cancel-btn:hover{
+    background:#d5d5d5;
+}
+.save-btn{
+    background:#c98452;
+    color:white;
+}
+.save-btn:hover{
+    background:#a96b3f;
+}
+@media(max-width:768px){
+    .page-header h1{
+        font-size:42px;
+    }
+    .personal-card{
+        padding:25px;
+    }
+    .row{
+        grid-template-columns:1fr;
+        gap:0;
+    }
+    .button-group{
+        flex-direction:column;
+    }
+    .cancel-btn,
+    .save-btn{
+        width:100%;
+    }
+}
+.row{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+.row .form-group{
+    min-width:0;
+}
+.row input{
+    width:100%;
+    box-sizing:border-box;
+}

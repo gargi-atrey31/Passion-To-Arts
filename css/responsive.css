@@ -1,0 +1,11 @@
+@media(max-width:1000px){
+.nav-links{
+    display:none;
+}
+.logo img{
+    width:170px;
+}
+.nav-icons{
+    gap:16px;
+}
+}

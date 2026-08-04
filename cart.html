@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | Passion To Arts</title>
+    <!-- Google Fonts -->
+    <link rel="icon" href="images/logo/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/cart.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+<header class="navbar">
+    <div class="container nav-container">
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <img src="images/logo/logo.png" alt="Passion To Arts Logo">
+        </a>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#category">Shop</a></li>
+                <li><a href="#category">Categories</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="nav-icons">
+    <a href="search.html">
+        <i class="fa-solid fa-magnifying-glass"></i>
+    </a>
+    <a href="wishlist.html">
+        <i class="fa-solid fa-heart"></i>
+    </a>
+    <a href="cart.html" class="active-icon">
+        <i class="fa-solid fa-cart-shopping"></i>
+    </a>
+    <a href="profile.html">
+        <i class="fa-solid fa-user"></i>
+    </a>
+</div>
+    </div>
+</header>
+
+<section class="cart-page">
+    <h1 class="cart-title">SHOPPING CART</h1>
+    <p class="cart-subtitle">
+        Review your handmade treasures before checkout.
+    </p>
+    <div class="cart-container">
+        <div class="cart-left">
+            <div class="empty-cart" id="emptyCart">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <h2>Your cart is empty</h2>
+                <p>
+                    Looks like you haven't added any handmade treasures yet.
+                </p>
+                <a href="index.html#category" class="continue-btn">
+                    Continue Shopping
+                </a>
+            </div>
+            <div class="cart-items" id="cartItems">
+            </div>
+        </div>
+        <div class="cart-summary" id="cartSummary">
+            <h2>Order Summary</h2>
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="subtotal">₹0</span>
+            </div>
+            <div class="summary-row">
+                <span>Shipping</span>
+                <span id="shipping">₹0</span>
+            </div>
+            <hr>
+            <div class="summary-row total">
+                <span>Total</span>
+                <span id="total">₹0</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">
+                Proceed to Checkout
+            </button>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container footer-container">
+        <div class="footer-logo">
+            <img src="images/logo/logo.png" alt="Passion To Arts">
+            <p>© 2026 Passion To Arts. All Rights Reserved.</p>
+        </div>
+        <div class="footer-links">
+            <h3>Quick Links :</h3>
+            <a href="index.html">Home</a>
+            <a href="#category">Shop</a>
+            <a href="#category">Categories</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-contact">
+    <h3>Contact Us :</h3>
+    <p>
+        <a href="tel:+918302543224"><i class="fa-solid fa-phone"></i> +91 8302543224</a>
+    </p>
+    <p>
+        <a href="tel:+918690955069"><i class="fa-solid fa-phone"></i> +91 8690955069</a>
+    </p>
+    <div class="footer-instagram">
+        <a href="https://www.instagram.com/passion_to_arts" target="_blank">
+            <i class="fa-brands fa-instagram"></i>
+            @passion_to_arts
+        </a>
+    </div>
+        <p></p>
+    <p>
+        <a href="mailto:passiontoarts@gmail.com"><i class="fa-solid fa-envelope"></i> passiontoarts@gmail.com</a>
+    </p>
+</div>
+    </div>
+</footer>
+    <script src="data/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/toast.js"></script>
+    <div id="toast"></div>
+</body>
+</html>

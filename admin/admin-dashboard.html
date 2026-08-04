@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <title>
+        Admin Dashboard | Passion To Arts
+    </title>
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet"
+        href="admin.css">
+    <link rel="stylesheet"
+        href="admin-dashboard.css">
+</head>
+
+<body>
+<div class="admin-wrapper">
+    <aside class="sidebar">
+    <div class="logo">
+        <img
+            src="../images/logo/logo.png"
+            alt="Logo">
+        <h2>
+            Passion To Arts
+        </h2>
+    </div>
+    <nav>
+        <a
+            href="admin-dashboard.html"
+            class="active">
+            <i class="fa-solid fa-chart-line"></i>
+            Dashboard
+        </a>
+        <a
+            href="admin-products.html">
+            <i class="fa-solid fa-box-open"></i>
+            Products
+        </a>
+        <a
+            href="add-product.html">
+            <i class="fa-solid fa-plus"></i>
+            Add Product
+        </a>
+        <a
+            href="admin-orders.html">
+            <i class="fa-solid fa-cart-shopping"></i>
+            Orders
+        </a>
+        <a
+            href="#"
+            id="logoutBtn">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Logout
+        </a>
+    </nav>
+</aside>
+<main class="dashboard">
+<header class="dashboard-header">
+<div>
+<h1>
+Dashboard
+</h1>
+<p>
+Welcome back, Admin 👋
+</p>
+</div>
+<div class="admin-profile">
+<i class="fa-solid fa-user-shield"></i>
+<span>
+Administrator
+</span>
+</div>
+</header>
+<section class="stats-grid">
+<div class="stat-card">
+<div class="stat-icon">
+<i class="fa-solid fa-box"></i>
+</div>
+<div>
+<h3>
+Total Products
+</h3>
+<h2 id="productsCount">
+0
+</h2>
+</div>
+</div>
+<div class="stat-card">
+<div class="stat-icon">
+<i class="fa-solid fa-cart-shopping"></i>
+</div>
+<div>
+<h3>
+Total Orders
+</h3>
+<h2 id="ordersCount">
+0
+</h2>
+</div>
+</div>
+<div class="stat-card">
+<div class="stat-icon">
+<i class="fa-solid fa-clock"></i>
+</div>
+<div>
+<h3>
+Pending Orders
+</h3>
+<h2 id="pendingOrders">
+0
+</h2>
+</div>
+</div>
+<div class="stat-card">
+<div class="stat-icon">
+<i class="fa-solid fa-indian-rupee-sign"></i>
+</div>
+<div>
+<h3>
+Revenue
+</h3>
+<h2 id="revenue">
+₹0
+</h2>
+</div>
+</div>
+</section>
+<section class="dashboard-section">
+<div class="section-title">
+<h2>
+Quick Actions
+</h2>
+</div>
+<div class="quick-actions">
+<a
+href="add-product.html"
+class="action-card">
+<i class="fa-solid fa-plus"></i>
+<h3>
+Add Product
+</h3>
+<p>
+Create a new handmade product.
+</p>
+</a>
+<a
+href="admin-products.html"
+class="action-card">
+<i class="fa-solid fa-box-open"></i>
+<h3>
+Manage Products
+</h3>
+<p>
+Edit or delete existing products.
+</p>
+</a>
+<a
+href="admin-orders.html"
+class="action-card">
+<i class="fa-solid fa-cart-shopping"></i>
+<h3>
+Manage Orders
+</h3>
+<p>
+Accept, ship or cancel customer orders.
+</p>
+</a>
+</div>
+</section>
+<section class="dashboard-section">
+    <div class="section-title">
+        <h2>
+            Recent Orders
+        </h2>
+        <a
+            href="admin-orders.html"
+            class="view-all">
+            View All
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+    </div>
+    <div class="recent-orders-card">
+        <table class="orders-table">
+            <thead>
+                <tr>
+                    <th>
+                        Order ID
+                    </th>
+                    <th>
+                        Customer
+                    </th>
+                    <th>
+                        Date
+                    </th>
+                    <th>
+                        Amount
+                    </th>
+                    <th>
+                        Status
+                    </th>
+                </tr>
+            </thead>
+            <tbody
+                id="recentOrdersBody">
+            </tbody>
+        </table>
+        <div
+            id="noOrders"
+            class="empty-state">
+            <i class="fa-solid fa-box-open"></i>
+            <h3>
+                No Orders Yet
+            </h3>
+            <p>
+                Customer orders will appear here once someone places an order.
+            </p>
+        </div>
+    </div>
+</section>
+</main>
+</div>
+<script src="../data/products.js"></script>
+<script src="admin-common.js"></script>
+<script src="admin-dashboard.js"></script>
+</body>
+</html>

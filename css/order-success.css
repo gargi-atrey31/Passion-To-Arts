@@ -1,0 +1,131 @@
+.success-page{
+    min-height:80vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:60px 20px;
+    background:#faf7f4;
+}
+.success-card{
+    width:100%;
+    max-width:650px;
+    background:#fff;
+    border-radius:28px;
+    padding:50px;
+    text-align:center;
+    box-shadow:0 12px 35px rgba(0,0,0,.08);
+}
+.success-icon{
+    font-size:90px;
+    color:#6cbf6f;
+    margin-bottom:25px;
+}
+.success-card h1{
+    font-family:"Playfair Display",serif;
+    font-size:42px;
+    color:#4b3429;
+    margin-bottom:18px;
+}
+.success-card p{
+    font-size:17px;
+    color:#666;
+    line-height:1.8;
+    margin-bottom:35px;
+}
+.order-id-box{
+    background:#f8efe8;
+    border-radius:18px;
+    padding:22px;
+    margin-bottom:30px;
+}
+.order-id-box span{
+    display:block;
+    font-size:15px;
+    color:#777;
+    margin-bottom:10px;
+}
+.order-id-box h2{
+    font-size:28px;
+    color:#c98452;
+    font-weight:700;
+}
+.order-info{
+    border-top:1px solid #ececec;
+    border-bottom:1px solid #ececec;
+    padding:25px 0;
+    margin-bottom:35px;
+}
+.info-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:16px 0;
+}
+.info-row span:first-child{
+    color:#666;
+    font-size:16px;
+}
+.info-row span:last-child{
+    font-weight:600;
+    color:#4b3429;
+    font-size:17px;
+}
+.success-buttons{
+    display:flex;
+    justify-content:center;
+    gap:18px;
+    flex-wrap:wrap;
+}
+.continue-btn,
+.orders-btn{
+    text-decoration:none;
+    padding:15px 34px;
+    border-radius:35px;
+    font-size:17px;
+    font-weight:600;
+    transition:.3s;
+}
+.continue-btn{
+    background:#c98452;
+    color:#fff;
+}
+.continue-btn:hover{
+    background:#b57244;
+}
+.orders-btn{
+    background:#fff;
+    color:#c98452;
+    border:2px solid #c98452;
+}
+.orders-btn:hover{
+    background:#c98452;
+    color:#fff;
+}
+@media(max-width:768px){
+.success-card{
+    padding:35px 25px;
+}
+.success-icon{
+    font-size:70px;
+}
+.success-card h1{
+    font-size:30px;
+}
+.order-id-box h2{
+    font-size:22px;
+}
+.info-row{
+    flex-direction:column;
+    gap:6px;
+}
+.info-row span{
+    text-align:center;
+}
+.success-buttons{
+    flex-direction:column;
+}
+.continue-btn,
+.orders-btn{
+    width:100%;
+}
+}

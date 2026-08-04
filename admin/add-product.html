@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+    <title>
+        Add Product | Passion To Arts
+    </title>
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link
+        rel="stylesheet"
+        href="admin.css">
+    <link
+        rel="stylesheet"
+        href="add-product.css">
+</head>
+
+<body>
+<div class="admin-wrapper">
+    <aside class="sidebar">
+        <div class="logo">
+            <img
+                src="../images/logo/logo.png"
+                alt="Logo">
+            <h2>
+                Passion To Arts
+            </h2>
+        </div>
+        <nav>
+            <a
+                href="admin-dashboard.html">
+                <i class="fa-solid fa-chart-line"></i>
+                Dashboard
+            </a>
+            <a
+                href="admin-products.html">
+                <i class="fa-solid fa-box-open"></i>
+                Products
+            </a>
+            <a
+                href="add-product.html"
+                class="active">
+                <i class="fa-solid fa-plus"></i>
+                Add Product
+            </a>
+            <a
+                href="admin-orders.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                Orders
+            </a>
+            <a
+                href="#"
+                id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </nav>
+    </aside>
+    <main class="dashboard">
+        <header class="page-header">
+            <div>
+                <h1>
+                    Add Product
+                </h1>
+                <p>
+                    Create a new handmade product for your store.
+                </p>
+            </div>
+        </header>
+        <form id="addProductForm">
+            <div class="form-card">
+                <div class="grid grid-2">
+                    <div class="form-group">
+                        <label>
+                            Product Name
+                        </label>
+                        <input
+                            type="text"
+                            id="productName"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            Category
+                        </label>
+                        <select
+                            id="productCategory"
+                            required>
+                            <option value="">
+                                Select Category
+                            </option>
+                            <option value="bookmarks">
+                                Bookmarks
+                            </option>
+                            <option value="name_art">
+                                Name Art
+                            </option>
+                            <option value="paintings">
+                                Paintings
+                            </option>
+                            <option value="accessories">
+                                Accessories
+                            </option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            Price (₹)
+                        </label>
+                        <input
+                            type="number"
+                            id="productPrice"
+                            min="1"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <label>
+                            Keywords
+                        </label>
+                        <input
+                            type="text"
+                            id="productKeywords"
+                            placeholder="bookmark handmade gift mandala">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>
+                        Description
+                    </label>
+                    <textarea
+                        id="productDescription"
+                        rows="6"
+                        required></textarea>
+                </div>
+                <div class="form-group">
+
+    <label>
+        Product Images
+    </label>
+
+    <div id="imageContainer">
+    </div>
+
+    <button
+        type="button"
+        id="addImageBtn"
+        class="btn btn-secondary">
+
+        <i class="fa-solid fa-plus"></i>
+
+        Add Image Path
+
+    </button>
+
+</div>
+                <div class="form-group">
+                    <label>
+                        Product Details
+                    </label>
+                    <div
+                        id="detailsContainer">
+                    </div>
+                    <button
+                        type="button"
+                        id="addDetailBtn"
+                        class="btn btn-secondary">
+                        <i class="fa-solid fa-plus"></i>
+                        Add Detail
+                    </button>
+                </div>
+                <div class="form-group">
+                    <label>
+                        Customizable
+                    </label>
+                    <select
+                        id="productCustomizable">
+                        <option value="true">
+                            Yes
+                        </option>
+                        <option value="false">
+                            No
+                        </option>
+                    </select>
+                </div>
+                <div class="form-buttons">
+                    <button
+                        type="reset"
+                        class="btn btn-secondary">
+                        <i class="fa-solid fa-rotate-left"></i>
+                        Reset
+                    </button>
+                    <button
+                        type="submit"
+                        class="btn btn-primary">
+                        <i class="fa-solid fa-plus"></i>
+                        Add Product
+                    </button>
+                </div>
+            </div>
+        </form>
+    </main>
+</div>
+<script src="../data/products.js"></script>
+<script src="admin-common.js"></script>
+<script src="add-product.js"></script>
+</body>
+</html>

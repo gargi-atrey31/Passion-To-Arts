@@ -1,0 +1,236 @@
+body{
+    background:#f7f7fb;
+    overflow:hidden;
+}
+.login-page{
+    width:100%;
+    min-height:100vh;
+    display:grid;
+    grid-template-columns:1fr 520px;
+}
+.login-left{
+    position:relative;
+    background:
+        linear-gradient(rgba(58,36,26,.65),
+        rgba(58,36,26,.65)),
+        url("../images/bg/mandala_bg.png");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.overlay{
+    width:85%;
+    max-width:650px;
+    color:#fff;
+    text-align:center;
+}
+.login-logo{
+    width:130px;
+    margin-bottom:25px;
+}
+.overlay h1{
+    font-family:"Playfair Display",serif;
+    font-size:56px;
+    margin-bottom:8px;
+    letter-spacing:1px;
+}
+.overlay>p{
+    font-size:22px;
+    opacity:.95;
+    margin-bottom:55px;
+}
+.welcome-text{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(12px);
+    padding:35px;
+    border-radius:24px;
+}
+.welcome-text h2{
+    font-family:"Playfair Display",serif;
+    font-size:34px;
+    margin-bottom:18px;
+}
+.welcome-text p{
+    line-height:1.9;
+    font-size:17px;
+    opacity:.95;
+}
+.login-right{
+    background:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:50px;
+}
+.login-card{
+    width:100%;
+    max-width:420px;
+}
+.login-card h2{
+    font-family:"Playfair Display",serif;
+    color:#4b3429;
+    font-size:42px;
+    margin-bottom:12px;
+}
+.login-card>p{
+    color:#777;
+    margin-bottom:35px;
+    font-size:16px;
+}
+#loginForm{
+    width:100%;
+}
+.form-group{
+    margin-bottom:24px;
+}
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#4b3429;
+}
+.input-box{
+    position:relative;
+}
+.input-box input{
+    width:100%;
+    padding:15px 52px;
+    border:1px solid #ddd;
+    border-radius:14px;
+    outline:none;
+    font-size:15px;
+    transition:.3s;
+    font-family:"Poppins",sans-serif;
+    background:#fff;
+}
+.input-box input:focus{
+    border-color:#c98452;
+    box-shadow:0 0 0 4px rgba(201,132,82,.15);
+}
+.input-box .fa-envelope,
+.input-box .fa-lock{
+    position:absolute;
+    left:18px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#999;
+    font-size:16px;
+}
+.toggle-password{
+    position:absolute;
+    right:18px;
+    top:50%;
+    transform:translateY(-50%);
+    color:#999;
+    cursor:pointer;
+    transition:.3s;
+}
+.toggle-password:hover{
+    color:#c98452;
+}
+.login-btn{
+    width:100%;
+    margin-top:12px;
+    padding:16px;
+    font-size:16px;
+    border-radius:14px;
+    justify-content:center;
+}
+.login-btn i{
+    margin-right:8px;
+}
+.back-home{
+    margin-top:28px;
+    text-align:center;
+}
+.back-home a{
+    text-decoration:none;
+    color:#777;
+    font-size:15px;
+    transition:.3s;
+}
+.back-home a:hover{
+    color:#c98452;
+}
+.back-home i{
+    margin-right:8px;
+}
+.login-card{
+    animation:fadeIn .7s ease;
+}
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+@media(max-width:1200px){
+.login-page{
+    grid-template-columns:1fr 480px;
+}
+.overlay h1{
+    font-size:48px;
+}
+}
+@media(max-width:992px){
+.login-page{
+    grid-template-columns:1fr;
+}
+.login-left{
+    display:none;
+}
+.login-right{
+    padding:35px;
+}
+.login-card{
+    max-width:450px;
+}
+}
+@media(max-width:600px){
+body{
+    overflow:auto;
+}
+.login-right{
+    padding:25px;
+}
+.login-card h2{
+    font-size:34px;
+}
+.login-card>p{
+    font-size:15px;
+}
+.input-box input{
+    padding:14px 48px;
+    font-size:14px;
+}
+.login-btn{
+    padding:15px;
+    font-size:15px;
+}
+.back-home{
+    margin-top:24px;
+}
+}
+@media(max-width:420px){
+.login-right{
+    padding:20px;
+}
+.login-card h2{
+    font-size:30px;
+}
+.form-group{
+    margin-bottom:20px;
+}
+.input-box input{
+    padding:13px 46px;
+}
+.login-btn{
+    padding:14px;
+}
+}

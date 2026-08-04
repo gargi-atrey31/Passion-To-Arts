@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wishlist | Passion To Arts</title>
+
+    <link rel="icon" href="images/logo/logo.png" type="image/png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/wishlist.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header class="navbar">
+    <div class="container nav-container">
+
+        <a href="index.html" class="logo">
+            <img src="images/logo/logo.png" alt="Passion To Arts">
+        </a>
+
+        <nav>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#category">Shop</a></li>
+                <li><a href="index.html#category">Categories</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="nav-icons">
+
+            <a href="search.html">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </a>
+
+            <a href="wishlist.html" class="active-icon">
+                <i class="fa-solid fa-heart"></i>
+            </a>
+
+            <a href="cart.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+            </a>
+
+            <a href="profile.html">
+                <i class="fa-solid fa-user"></i>
+            </a>
+
+        </div>
+
+    </div>
+</header>
+
+<!-- ================= PAGE HEADER ================= -->
+
+<section class="page-header">
+
+    <h1>MY WISHLIST</h1>
+
+    <p>
+        Save your favourite handmade treasures for later.
+    </p>
+
+</section>
+
+<!-- ================= WISHLIST ================= -->
+
+<section class="wishlist-page">
+
+    <div id="wishlistItems" class="wishlist-items">
+        <!-- JS -->
+    </div>
+
+    <div id="emptyWishlist" class="empty-wishlist">
+
+        <i class="fa-solid fa-heart"></i>
+
+        <h2>Your Wishlist is Empty</h2>
+
+        <p>
+            Looks like you haven't added any favourites yet.
+        </p>
+
+        <a href="index.html#category" class="continue-btn">
+            Continue Shopping
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="container footer-container">
+
+        <div class="footer-logo">
+            <img src="images/logo/logo.png" alt="">
+            <p>© 2026 Passion To Arts. All Rights Reserved.</p>
+        </div>
+
+        <div class="footer-links">
+
+            <h3>Quick Links :</h3>
+
+            <a href="index.html">Home</a>
+            <a href="index.html#category">Shop</a>
+            <a href="index.html#category">Categories</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Contact Us :</h3>
+
+            <p>
+                <a href="tel:+918302543224">
+                    <i class="fa-solid fa-phone"></i>
+                    +91 8302543224
+                </a>
+            </p>
+
+            <p>
+                <a href="tel:+918690955069">
+                    <i class="fa-solid fa-phone"></i>
+                    +91 8690955069
+                </a>
+            </p>
+
+            <div class="footer-instagram">
+                <a href="https://www.instagram.com/passion_to_arts" target="_blank">
+                    <i class="fa-brands fa-instagram"></i>
+                    @passion_to_arts
+                </a>
+            </div>
+
+            <p></p>
+
+            <p>
+                <a href="mailto:passiontoarts@gmail.com">
+                    <i class="fa-solid fa-envelope"></i>
+                    passiontoarts@gmail.com
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- JS -->
+<script src="data/products.js"></script>
+<script src="js/toast.js"></script>
+<script src="js/wishlist.js"></script>
+
+<div id="toast"></div>
+
+</body>
+</html>

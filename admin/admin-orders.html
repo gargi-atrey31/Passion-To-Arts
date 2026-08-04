@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Orders | Passion To Arts</title>
+    <link rel="icon" href="../images/logo/logo.png" type="image/png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="admin-orders.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+<div class="dashboard-container">
+    <aside class="sidebar">
+        <div class="sidebar-top">
+            <img
+                src="../images/logo/logo.png"
+                class="sidebar-logo"
+                alt="Logo">
+            <h2>Passion To Arts</h2>
+            <p>Admin Panel</p>
+        </div>
+        <nav class="sidebar-menu">
+            <a href="admin-dashboard.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+            <a href="admin-orders.html" class="active">
+                <i class="fa-solid fa-box"></i>
+                Orders
+            </a>
+            <a href="admin-products.html">
+                <i class="fa-solid fa-store"></i>
+                Products
+            </a>
+            <a href="add-product.html">
+                <i class="fa-solid fa-plus"></i>
+                Add Product
+            </a>
+            <a href="#" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+            </a>
+        </nav>
+    </aside>
+    <main class="main-content">
+        <div class="page-title">
+            <h1>Orders</h1>
+            <p>
+                Manage all customer orders.
+            </p>
+        </div>
+        <div id="ordersContainer">
+        </div>
+        <div
+            id="emptyOrders"
+            class="empty-orders"
+            style="display:none;">
+            <i class="fa-solid fa-box-open"></i>
+            <h2>No Orders Yet</h2>
+            <p>
+                Customer orders will appear here.
+            </p>
+        </div>
+    </main>
+</div>
+<script src="admin-orders.js"></script>
+<script src="../js/toast.js"></script>
+<div id="toast"></div>
+</body>
+</html>
