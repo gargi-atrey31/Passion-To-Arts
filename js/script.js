@@ -65,3 +65,29 @@ if (slides.length > 0 && dots.length > 0 && slider) {
     });
 
 }
+const menuBtn = document.querySelector(".menu-toggle");
+const mobileMenu = document.querySelector(".mobile-menu");
+
+console.log(menuBtn);
+console.log(mobileMenu);
+
+if(menuBtn && mobileMenu){
+
+    menuBtn.addEventListener("click",()=>{
+
+        console.log("Menu Clicked");
+
+        mobileMenu.classList.toggle("show");
+
+    });
+
+}
+document.querySelectorAll(".mobile-menu a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        mobileMenu.classList.remove("show");
+
+    });
+
+});

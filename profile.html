@@ -14,7 +14,6 @@
     <link rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
-
 <body>
 <header class="navbar">
     <div class="container nav-container">
@@ -43,10 +42,19 @@
             <a href="profile.html" class="active-icon">
                 <i class="fa-solid fa-user"></i>
             </a>
+            <button class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+    </button>
         </div>
     </div>
 </header>
-
+<div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="#category">Shop</a>
+    <a href="#category">Categories</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+</div>
 <section class="page-header">
     <h1>MY PROFILE</h1>
     <p>
@@ -143,7 +151,6 @@
         </form>
     </div>
 </section>
-
 <footer class="footer">
     <div class="container footer-container">
         <div class="footer-logo">
@@ -191,8 +198,8 @@
         </div>
     </div>
 </footer>
-
 <script src="js/profile.js"></script>
+<script src="js/script.js"></script>
 <script src="js/toast.js"></script>
 <div id="toast"></div>
 </body>

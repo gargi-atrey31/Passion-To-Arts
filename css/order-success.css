@@ -1,10 +1,9 @@
 .success-page{
-    min-height:80vh;
+    min-height:calc(100vh - 160px);
     display:flex;
     justify-content:center;
     align-items:center;
     padding:60px 20px;
-    background:#faf7f4;
 }
 .success-card{
     width:100%;

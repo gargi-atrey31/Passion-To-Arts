@@ -136,7 +136,7 @@ button{
 }
 .hero{
     width:100%;
-    min-height:90vh;
+    min-height:auto;
     display:flex;
     justify-content:space-between;
     align-items:center;
