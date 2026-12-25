@@ -36,7 +36,7 @@ if (cart.length === 0) {
         `;
     });
 }
-shippingCost = subtotalAmount >= 500 ? 0 : 50;
+shippingCost = subtotalAmount > 0 ? 50 : 0;
 subtotal.innerText = "₹" + subtotalAmount;
 shipping.innerText = shippingCost === 0 ? "FREE" : "₹" + shippingCost;
 total.innerText = "₹" + (subtotalAmount + shippingCost);
