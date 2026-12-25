@@ -3,45 +3,28 @@ const emailInput = document.getElementById("email");
 const passwordInput = document.getElementById("password");
 const togglePassword = document.getElementById("togglePassword");
 
-const ADMIN_EMAIL = "admin@passiontoarts.com";
-const ADMIN_PASSWORD = "admin123";
-
+// This is only a local demo gate, NOT real authentication.
+// Never use it to protect customer data or a live store.
 togglePassword.addEventListener("click", () => {
-    if (passwordInput.type === "password") {
-        passwordInput.type = "text";
-        togglePassword.classList.remove("fa-eye");
-        togglePassword.classList.add("fa-eye-slash");
-    }
-    else {
-        passwordInput.type = "password";
-        togglePassword.classList.remove("fa-eye-slash");
-        togglePassword.classList.add("fa-eye");
-    }
+    const showPassword = passwordInput.type === "password";
+    passwordInput.type = showPassword ? "text" : "password";
+    togglePassword.classList.toggle("fa-eye", !showPassword);
+    togglePassword.classList.toggle("fa-eye-slash", showPassword);
 });
+
 loginForm.addEventListener("submit", function (e) {
     e.preventDefault();
-    const email = emailInput.value.trim();
-    const password = passwordInput.value.trim();
-    if (email === "") {
-        alert("Please enter email.");
-        emailInput.focus();
+    if (!emailInput.value.trim() || !passwordInput.value) {
+        alert("Please enter the demo email and password fields.");
         return;
     }
-    if (password === "") {
-        alert("Please enter password.");
-        passwordInput.focus();
-        return;
-    }
-    if (
-        email !== ADMIN_EMAIL ||
-        password !== ADMIN_PASSWORD
-    ) {
-        alert("Invalid email or password.");
-        return;
-    }
-    localStorage.setItem("adminLoggedIn", "true");
+
+    // A tab-scoped marker reduces accidental access only.
+    // It can still be bypassed by anyone with browser developer tools.
+    sessionStorage.setItem("adminDemoSession", "true");
     window.location.href = "admin-dashboard.html";
 });
-if (localStorage.getItem("adminLoggedIn") === "true") {
+
+if (sessionStorage.getItem("adminDemoSession") === "true") {
     window.location.href = "admin-dashboard.html";
 }
