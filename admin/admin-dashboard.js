@@ -2,49 +2,36 @@ document.getElementById("productsCount").textContent = getProductsCount();
 document.getElementById("ordersCount").textContent = getOrdersCount();
 document.getElementById("pendingOrders").textContent = getPendingOrdersCount();
 document.getElementById("revenue").textContent = "₹" + getRevenue().toLocaleString("en-IN");
+
 const orders = getOrders();
 const tbody = document.getElementById("recentOrdersBody");
 const emptyState = document.getElementById("noOrders");
 tbody.innerHTML = "";
-if (orders.length === 0) {
+
+if (!orders.length) {
     emptyState.style.display = "block";
-}
-else{
+} else {
     emptyState.style.display = "none";
-    const recentOrders = [...orders].reverse().slice(0, 5);
-    recentOrders.forEach(order => {
-        let statusClass = "";
-        switch(order.status){
-            case "Pending":
-                statusClass = "pending";
-                break;
-            case "Accepted":
-                statusClass = "accepted";
-                break;
-            case "Shipped":
-                statusClass = "shipped";
-                break;
-            case "Delivered":
-                statusClass = "delivered";
-                break;
-            case "Cancelled":
-                statusClass = "cancelled";
-                break;
-            default:
-                statusClass = "pending";
-        }
-        tbody.innerHTML += `
-        <tr>
-            <td>${order.id}</td>
-            <td>${order.customer?.name || "-"}</td>
-            <td>${order.date || "-"}</td>
+    orders.slice(0, 5).forEach(order => {
+        const status = order.status || "Pending";
+        const statusClass = ({
+            "Pending": "pending",
+            "Payment Verification Pending": "pending",
+            "Payment Received": "accepted",
+            "Accepted": "accepted",
+            "Shipped": "shipped",
+            "Delivered": "delivered",
+            "Cancelled": "cancelled"
+        })[status] || "pending";
+
+        const row = document.createElement("tr");
+        row.innerHTML = `
+            <td>${escapeHTML(order.id)}</td>
+            <td>${escapeHTML(order.customer?.name || "-")}</td>
+            <td>${escapeHTML(order.date || "-")}</td>
             <td>₹${Number(order.total || 0).toLocaleString("en-IN")}</td>
-            <td>
-                <span class="status ${statusClass}">
-                    ${order.status}
-                </span>
-            </td>
-        </tr>
+            <td><span class="status ${statusClass}">${escapeHTML(status)}</span></td>
         `;
+        tbody.appendChild(row);
     });
 }
