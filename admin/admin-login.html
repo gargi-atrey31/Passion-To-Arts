@@ -3,79 +3,55 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Login | Passion To Arts</title>
+    <title>Admin Demo Login | Passion To Arts</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <link rel="stylesheet" href="admin.css">
     <link rel="stylesheet" href="admin-login.css">
 </head>
-
 <body>
     <div class="login-page">
         <div class="login-left">
             <div class="overlay">
                 <img src="images/logo/logo.png" alt="Passion To Arts Logo" class="login-logo">
                 <h1>Passion To Arts</h1>
-                <p>
-                    Admin Portal
-                </p>
+                <p>Admin Portal</p>
                 <div class="welcome-text">
                     <h2>Welcome Back!</h2>
-                    <p>
-                        Manage products, orders and your handmade art store
-                        from one beautiful dashboard.
-                    </p>
+                    <p>Manage products and review locally saved demo orders.</p>
                 </div>
             </div>
         </div>
         <div class="login-right">
             <div class="login-card">
-                <h2>Admin Login</h2>
-                <p>
-                    Sign in to continue
-                </p>
+                <h2>Admin Demo Access</h2>
+                <p>Enter any non-empty values to open the local demo panel.</p>
+                <div role="alert" style="padding:12px;margin:14px 0;background:#fff3cd;color:#664d03;border-radius:8px;font-size:13px;line-height:1.5;">
+                    Demo only — this page does not authenticate an administrator. Do not store real customer or payment information here.
+                </div>
                 <form id="loginForm">
                     <div class="form-group">
-                        <label>Email</label>
+                        <label for="email">Email (demo)</label>
                         <div class="input-box">
                             <i class="fa-solid fa-envelope"></i>
-                            <input
-                                type="email"
-                                id="email"
-                                placeholder="Enter admin email"
-                                required>
+                            <input type="email" id="email" placeholder="Enter any email" required>
                         </div>
                     </div>
                     <div class="form-group">
-                        <label>Password</label>
+                        <label for="password">Password (demo)</label>
                         <div class="input-box">
                             <i class="fa-solid fa-lock"></i>
-                            <input
-                                type="password"
-                                id="password"
-                                placeholder="Enter password"
-                                required>
-                            <i
-                                class="fa-solid fa-eye toggle-password"
-                                id="togglePassword">
-                            </i>
+                            <input type="password" id="password" placeholder="Enter any value" required>
+                            <i class="fa-solid fa-eye toggle-password" id="togglePassword"></i>
                         </div>
                     </div>
-                    <button
-                        type="submit"
-                        class="btn btn-primary login-btn">
-                        <i class="fa-solid fa-right-to-bracket"></i>
-                        Login
+                    <button type="submit" class="btn btn-primary login-btn">
+                        <i class="fa-solid fa-right-to-bracket"></i> Open Demo Panel
                     </button>
                 </form>
                 <div class="back-home">
-                    <a href="../index.html">
-                        <i class="fa-solid fa-arrow-left"></i>
-                        Back to Website
-                    </a>
+                    <a href="../index.html"><i class="fa-solid fa-arrow-left"></i> Back to Website</a>
                 </div>
             </div>
         </div>
